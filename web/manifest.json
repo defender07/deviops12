@@ -1,0 +1,9 @@
+{
+  "name": "Flutter DevOps Task Manager",
+  "short_name": "DevOps Tasks",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f5f7fc",
+  "theme_color": "#3156c8",
+  "description": "A local-first task manager for your daily work."
+}
